@@ -1,0 +1,17 @@
+# Dataset (large files)
+Dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+myenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.log
